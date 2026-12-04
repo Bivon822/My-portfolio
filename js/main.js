@@ -99,9 +99,43 @@ document.addEventListener('DOMContentLoaded', function() {
                     card.style.display = 'none';
                 }
             });
+            updateReadMore();
         });
     });
-    
+
+    // "Read more" for long project descriptions
+    const projectDescs = document.querySelectorAll('.project-desc');
+
+    projectDescs.forEach(desc => {
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        btn.className = 'read-more-btn';
+        btn.textContent = 'Read more';
+        btn.setAttribute('aria-expanded', 'false');
+        btn.hidden = true;
+        desc.after(btn);
+
+        btn.addEventListener('click', () => {
+            const expanded = desc.classList.toggle('clamped') === false;
+            btn.textContent = expanded ? 'Read less' : 'Read more';
+            btn.setAttribute('aria-expanded', String(expanded));
+        });
+    });
+
+    // Clamp each description and show the button only when the text overflows
+    function updateReadMore() {
+        projectDescs.forEach(desc => {
+            const btn = desc.nextElementSibling;
+            if (btn.getAttribute('aria-expanded') === 'true') return;
+            if (desc.offsetParent === null) return; // card hidden by a filter
+            desc.classList.add('clamped');
+            btn.hidden = desc.scrollHeight <= desc.clientHeight + 1;
+        });
+    }
+
+    updateReadMore();
+    window.addEventListener('resize', updateReadMore);
+
     // Smooth scrolling for anchor links
     document.querySelectorAll('a[href^="#"]').forEach(anchor => {
         anchor.addEventListener('click', function(e) {
