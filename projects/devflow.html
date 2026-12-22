@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="DevFlow by Bivon Momanyi: A full-stack project management app for developer teams: a lean, self-built alternative to tools like Jira or Linear.">
+    <meta name="author" content="Bivon Momanyi">
+    <meta property="og:title" content="DevFlow | Bivon Momanyi">
+    <meta property="og:description" content="A full-stack project management app for developer teams: a lean, self-built alternative to tools like Jira or Linear.">
+    <meta property="og:image" content="../assets/images/devflow.png">
+    <meta property="og:type" content="article">
+    <title>DevFlow | Bivon Momanyi</title>
+    <link rel="icon" type="image/x-icon" href="../assets/images/favicon_io/profile-picture.png">
+    <link rel="stylesheet" href="../css/styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav id="navbar">
+        <div class="container">
+            <div class="logo">
+                <a href="../index.html#hero">Portfolio</a>
+            </div>
+            <ul class="nav-links">
+                <li><a href="../index.html#about">About</a></li>
+                <li><a href="../index.html#skills">Skills</a></li>
+                <li><a href="../index.html#experience">Experience</a></li>
+                <li><a href="../index.html#projects">Projects</a></li>
+                <li><a href="../index.html#education">Education</a></li>
+                <li><a href="../index.html#contact">Contact</a></li>
+            </ul>
+            <div class="nav-right">
+                <div class="social-links">
+                    <a href="https://github.com/Bivon822" target="_blank" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                    <a href="https://www.linkedin.com/in/bivon-momanyi-88024a257/" target="_blank" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                    <a href="https://twitter.com/breg254" target="_blank" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                </div>
+                <a href="../assets/Bivon_Resume.pdf" target="_blank" class="btn btn-outlined">Resume</a>
+            </div>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <main class="project-page">
+        <div class="container">
+            <a href="../index.html#projects" class="back-link"><i class="fas fa-arrow-left"></i> Back to projects</a>
+
+            <header class="project-hero">
+                <h1>DevFlow</h1>
+                <p class="project-lead">A full-stack project management app for developer teams: a lean, self-built alternative to tools like Jira or Linear.</p>
+                <div class="project-tags">
+                    <span>Next.js</span>
+                    <span>TypeScript</span>
+                    <span>PostgreSQL</span>
+                    <span>Prisma</span>
+                    <span>Auth.js</span>
+                    <span>Tailwind CSS</span>
+                </div>
+                <p class="project-context"><i class="fas fa-circle-info"></i> A learning project, built one feature at a time to move from the Next.js documentation to a real, working, multi-user application.</p>
+                <div class="project-actions">
+                    <a href="https://github.com/Bivon822/DevFlow" target="_blank" rel="noopener noreferrer" class="btn btn-primary"><i class="fab fa-github"></i> View Code</a>
+                </div>
+            </header>
+
+            <figure class="project-shot">
+                <img src="../assets/images/devflow.png" alt="DevFlow sign-in page with Continue with GitHub button">
+                <figcaption>Sign-in page: one click with GitHub, and DevFlow only asks for name, avatar and email.</figcaption>
+            </figure>
+
+            <section class="project-section">
+                <h2>The problem</h2>
+                <p>Small developer teams often end up managing work in places that weren&#x27;t built for it:</p>
+                <ul class="project-list">
+                    <li><strong>Tasks are scattered.</strong> Work lives across chats, spreadsheets and sticky notes, so nobody has the full picture.</li>
+                    <li><strong>Big tools are heavy.</strong> Tools like Jira can be costly and complex for a small team that just needs a board.</li>
+                    <li><strong>It&#x27;s unclear who is doing what.</strong> Without assignees, due dates and a history, work slips through the cracks.</li>
+                </ul>
+            </section>
+
+            <section class="project-section">
+                <h2>The solution</h2>
+                <p>DevFlow gives a team one place to plan and track work. People sign in with GitHub, create projects, invite teammates, move tasks across a Kanban board and see every change in an activity feed, all backed by a real relational database and real authentication, not mock data.</p>
+            </section>
+
+            <section class="project-section">
+                <h2>Key features</h2>
+                <div class="feature-grid">
+                    <div class="feature-card">
+                        <i class="fab fa-github"></i>
+                        <h3>GitHub sign-in</h3>
+                        <p>Real sign-in through GitHub OAuth, with sessions stored in the database. No new password to remember.</p>
+                    </div>
+                    <div class="feature-card">
+                        <i class="fas fa-users"></i>
+                        <h3>Projects and teams</h3>
+                        <p>Create, edit and delete projects. Invite members by email, remove them, or leave a project.</p>
+                    </div>
+                    <div class="feature-card">
+                        <i class="fas fa-table-columns"></i>
+                        <h3>Drag-and-drop Kanban</h3>
+                        <p>Move tasks between To Do, In Progress and Done by dragging them across the board.</p>
+                    </div>
+                    <div class="feature-card">
+                        <i class="fas fa-list-check"></i>
+                        <h3>Tasks and comments</h3>
+                        <p>Create, edit and assign tasks, set due dates and discuss each task in its own comment thread.</p>
+                    </div>
+                    <div class="feature-card">
+                        <i class="fas fa-clock-rotate-left"></i>
+                        <h3>Activity feed</h3>
+                        <p>A running log of who did what and when, across the whole project.</p>
+                    </div>
+                    <div class="feature-card">
+                        <i class="fas fa-chart-pie"></i>
+                        <h3>Search, filters and stats</h3>
+                        <p>Filter tasks by assignee or priority, search across projects and tasks, and see completion stats on a dashboard.</p>
+                    </div>
+                </div>
+            </section>
+
+            <section class="project-section">
+                <h2>Technical highlights</h2>
+                <ul class="project-list">
+                    <li><strong>Server Components by default:</strong> pages read data straight from the database on the server, so database credentials never reach the browser.</li>
+                    <li><strong>Server Actions for writes:</strong> creating tasks, inviting members and updating projects run as server-only functions called directly from forms.</li>
+                    <li><strong>Permissions enforced on the server:</strong> every check, such as &quot;only the owner can delete this project&quot;, runs inside the server action, not just by hiding a button.</li>
+                    <li><strong>Relational data model:</strong> a many-to-many Users and Projects relationship with roles, plus cascading deletes so removing a project cleanly removes everything in it.</li>
+                    <li><strong>Polished UX:</strong> pagination on long lists, loading skeletons and friendly error screens.</li>
+                </ul>
+            </section>
+
+            <div class="project-footer-nav">
+                <a href="../index.html#projects" class="btn btn-outlined">Back to projects</a>
+                <a href="https://github.com/Bivon822/DevFlow" target="_blank" rel="noopener noreferrer" class="btn btn-primary"><i class="fab fa-github"></i> View Code</a>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="copyright">
+                <p>&copy; <span id="year"></span> Bivon. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../js/main.js"></script>
+    <script>
+        document.getElementById("year").textContent = new Date().getFullYear();
+    </script>
+</body>
+</html>

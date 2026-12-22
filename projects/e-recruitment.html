@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="E-Recruitment Portal by Bivon Momanyi: a full-stack Django hiring platform that takes recruitment from job posting to accepted offer in one system.">
+    <meta name="author" content="Bivon Momanyi">
+    <meta property="og:title" content="E-Recruitment Portal | Bivon Momanyi">
+    <meta property="og:description" content="A full-stack hiring platform that takes recruitment from job posting to accepted offer in one system.">
+    <meta property="og:image" content="../assets/images/recruitment-hr-dashboard.png">
+    <meta property="og:type" content="article">
+    <title>E-Recruitment Portal | Bivon Momanyi</title>
+    <link rel="icon" type="image/x-icon" href="../assets/images/favicon_io/profile-picture.png">
+    <link rel="stylesheet" href="../css/styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav id="navbar">
+        <div class="container">
+            <div class="logo">
+                <a href="../index.html#hero">Portfolio</a>
+            </div>
+            <ul class="nav-links">
+                <li><a href="../index.html#about">About</a></li>
+                <li><a href="../index.html#skills">Skills</a></li>
+                <li><a href="../index.html#experience">Experience</a></li>
+                <li><a href="../index.html#projects">Projects</a></li>
+                <li><a href="../index.html#education">Education</a></li>
+                <li><a href="../index.html#contact">Contact</a></li>
+            </ul>
+            <div class="nav-right">
+                <div class="social-links">
+                    <a href="https://github.com/Bivon822" target="_blank" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                    <a href="https://www.linkedin.com/in/bivon-momanyi-88024a257/" target="_blank" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                    <a href="https://twitter.com/breg254" target="_blank" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                </div>
+                <a href="../assets/Bivon_Resume.pdf" target="_blank" class="btn btn-outlined">Resume</a>
+            </div>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <main class="project-page">
+        <div class="container">
+            <a href="../index.html#projects" class="back-link"><i class="fas fa-arrow-left"></i> Back to projects</a>
+
+            <header class="project-hero">
+                <h1>E-Recruitment Portal</h1>
+                <p class="project-lead">A full-stack hiring platform that takes recruitment from job posting to accepted offer in one system.</p>
+                <div class="project-tags">
+                    <span>Python</span>
+                    <span>Django</span>
+                    <span>Bootstrap 5</span>
+                    <span>JavaScript</span>
+                    <span>FullCalendar</span>
+                    <span>PostgreSQL</span>
+                </div>
+                <div class="project-actions">
+                    <a href="https://github.com/Bivon822/E-Recruitment-Portal" target="_blank" rel="noopener noreferrer" class="btn btn-primary"><i class="fab fa-github"></i> View Code</a>
+                </div>
+            </header>
+
+            <figure class="project-shot">
+                <img src="../assets/images/recruitment-hr-dashboard.png" alt="HR hiring overview showing open jobs, applications, interviews, offers, the hiring pipeline by stage and upcoming interviews">
+                <figcaption>HR dashboard: open jobs, the hiring pipeline by stage, upcoming interviews and offers awaiting reply.</figcaption>
+            </figure>
+
+            <section class="project-section">
+                <h2>The problem</h2>
+                <p>Many organisations still hire through email, paper CVs and spreadsheets, and it breaks down in predictable ways:</p>
+                <ul class="project-list">
+                    <li><strong>Applications get lost.</strong> CVs sit in inboxes, and nobody can see who applied or where each person stands.</li>
+                    <li><strong>Candidates hear nothing.</strong> The only way to check progress is to email HR and wait.</li>
+                    <li><strong>Reviews are inconsistent.</strong> Shortlisting, scheduling and interview scores are scattered across different tools.</li>
+                    <li><strong>Decisions lack data.</strong> Management can't say how long hiring takes or why candidates are rejected.</li>
+                    <li><strong>Personal data is exposed.</strong> Spreadsheets are easy to over-share and keep no record of who changed what.</li>
+                </ul>
+            </section>
+
+            <section class="project-section">
+                <h2>The solution</h2>
+                <p>I built one platform for candidates, HR teams, interviewers and administrators. Every application has a clear status and a full history, so candidates can follow their progress and HR can manage each stage in one place.</p>
+            </section>
+
+            <figure class="project-shot">
+                <img src="../assets/images/recruitment-applicant-dashboard.png" alt="Applicant dashboard showing each application's progress from submitted to offer, and profile completion" loading="lazy">
+                <figcaption>Applicant dashboard: each application's progress from submission to offer, plus profile completion.</figcaption>
+            </figure>
+
+            <section class="project-section">
+                <h2>Key features</h2>
+                <div class="feature-grid">
+                    <div class="feature-card">
+                        <i class="fas fa-route"></i>
+                        <h3>Candidate progress tracking</h3>
+                        <p>Applicants build a reusable profile, apply to jobs and follow each stage from submission to offer, with email updates at key steps.</p>
+                    </div>
+                    <div class="feature-card">
+                        <i class="fas fa-filter"></i>
+                        <h3>Applicant pipeline</h3>
+                        <p>HR can search, filter and bulk-update applications, add internal notes and see every status change.</p>
+                    </div>
+                    <div class="feature-card">
+                        <i class="fas fa-clipboard-check"></i>
+                        <h3>Job approval workflow</h3>
+                        <p>HR officers draft jobs, and administrators approve them or return them with comments.</p>
+                    </div>
+                    <div class="feature-card">
+                        <i class="fas fa-calendar-check"></i>
+                        <h3>Interview scheduling and scoring</h3>
+                        <p>HR books panel interviews with automatic calendar invites. Panel members score four criteria, and the system averages the results.</p>
+                    </div>
+                    <div class="feature-card">
+                        <i class="fas fa-file-signature"></i>
+                        <h3>Digital offers</h3>
+                        <p>The system generates PDF offer letters that candidates can accept or decline online.</p>
+                    </div>
+                    <div class="feature-card">
+                        <i class="fas fa-chart-line"></i>
+                        <h3>Analytics and reports</h3>
+                        <p>Dashboards cover time to hire, stage conversion, offer acceptance and rejection reasons, with PDF and CSV export.</p>
+                    </div>
+                </div>
+            </section>
+
+            <figure class="project-shot">
+                <img src="../assets/images/recruitment-login.png" alt="E-Recruitment Portal sign-in page for candidates" loading="lazy">
+                <figcaption>Candidate sign-in page.</figcaption>
+            </figure>
+
+            <section class="project-section">
+                <h2>Technical highlights</h2>
+                <ul class="project-list">
+                    <li><strong>Department-level access control:</strong> Permissions for three staff roles apply across every list, export and report.</li>
+                    <li><strong>Security hardening:</strong> I added server-side permission checks, access-checked downloads, randomised upload paths and CSV injection protection.</li>
+                    <li><strong>Automated testing:</strong> 95 tests cover permissions, applications, interviews, offers and reports.</li>
+                </ul>
+            </section>
+
+            <div class="project-footer-nav">
+                <a href="../index.html#projects" class="btn btn-outlined">Back to projects</a>
+                <a href="https://github.com/Bivon822/E-Recruitment-Portal" target="_blank" rel="noopener noreferrer" class="btn btn-primary"><i class="fab fa-github"></i> View Code</a>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="copyright">
+                <p>&copy; <span id="year"></span> Bivon. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../js/main.js"></script>
+    <script>
+        document.getElementById("year").textContent = new Date().getFullYear();
+    </script>
+</body>
+</html>

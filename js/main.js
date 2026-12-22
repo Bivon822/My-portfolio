@@ -107,6 +107,17 @@ document.addEventListener('DOMContentLoaded', function() {
     const projectDescs = document.querySelectorAll('.project-desc');
 
     projectDescs.forEach(desc => {
+        // Projects with their own detail page link there instead of expanding
+        if (desc.dataset.moreUrl) {
+            const link = document.createElement('a');
+            link.href = desc.dataset.moreUrl;
+            link.className = 'read-more-btn';
+            link.textContent = 'Read more';
+            link.dataset.page = 'true';
+            desc.after(link);
+            return;
+        }
+
         const btn = document.createElement('button');
         btn.type = 'button';
         btn.className = 'read-more-btn';
@@ -129,6 +140,7 @@ document.addEventListener('DOMContentLoaded', function() {
             if (btn.getAttribute('aria-expanded') === 'true') return;
             if (desc.offsetParent === null) return; // card hidden by a filter
             desc.classList.add('clamped');
+            if (btn.dataset.page) return; // detail-page link is always shown
             btn.hidden = desc.scrollHeight <= desc.clientHeight + 1;
         });
     }
@@ -177,6 +189,7 @@ document.addEventListener('DOMContentLoaded', function() {
 document.addEventListener("DOMContentLoaded", function () {
 
   const dynamicContent = document.getElementById("dynamic-text");
+  if (!dynamicContent) return; // only the home page has the typing effect
 
   const phrases = ["Software Developer...", "IT Support Specialist..."]
   let pharseIndex = 0;

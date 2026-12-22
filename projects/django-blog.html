@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Django Blog App by Bivon Momanyi: A feature-rich blogging platform built with Django, with content creation, post management, user accounts and reader comments.">
+    <meta name="author" content="Bivon Momanyi">
+    <meta property="og:title" content="Django Blog App | Bivon Momanyi">
+    <meta property="og:description" content="A feature-rich blogging platform built with Django, with content creation, post management, user accounts and reader comments.">
+    <meta property="og:image" content="../assets/images/profile.png">
+    <meta property="og:type" content="article">
+    <title>Django Blog App | Bivon Momanyi</title>
+    <link rel="icon" type="image/x-icon" href="../assets/images/favicon_io/profile-picture.png">
+    <link rel="stylesheet" href="../css/styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav id="navbar">
+        <div class="container">
+            <div class="logo">
+                <a href="../index.html#hero">Portfolio</a>
+            </div>
+            <ul class="nav-links">
+                <li><a href="../index.html#about">About</a></li>
+                <li><a href="../index.html#skills">Skills</a></li>
+                <li><a href="../index.html#experience">Experience</a></li>
+                <li><a href="../index.html#projects">Projects</a></li>
+                <li><a href="../index.html#education">Education</a></li>
+                <li><a href="../index.html#contact">Contact</a></li>
+            </ul>
+            <div class="nav-right">
+                <div class="social-links">
+                    <a href="https://github.com/Bivon822" target="_blank" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                    <a href="https://www.linkedin.com/in/bivon-momanyi-88024a257/" target="_blank" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                    <a href="https://twitter.com/breg254" target="_blank" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                </div>
+                <a href="../assets/Bivon_Resume.pdf" target="_blank" class="btn btn-outlined">Resume</a>
+            </div>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <main class="project-page">
+        <div class="container">
+            <a href="../index.html#projects" class="back-link"><i class="fas fa-arrow-left"></i> Back to projects</a>
+
+            <header class="project-hero">
+                <h1>Django Blog App</h1>
+                <p class="project-lead">A feature-rich blogging platform built with Django, with content creation, post management, user accounts and reader comments.</p>
+                <div class="project-tags">
+                    <span>Python</span>
+                    <span>Django</span>
+                    <span>PostgreSQL</span>
+                    <span>Bootstrap</span>
+                </div>
+                <p class="project-context"><i class="fas fa-circle-info"></i> A learning project to practise Django&#x27;s Model-View-Template (MVT) architecture end to end.</p>
+                <div class="project-actions">
+                    <a href="https://github.com/Bivon822/Django-Blog-App" target="_blank" rel="noopener noreferrer" class="btn btn-primary"><i class="fab fa-github"></i> View Code</a>
+                </div>
+            </header>
+
+            <figure class="project-shot">
+                <img src="../assets/images/profile.png" alt="Django Blog user profile page with username, email and profile picture fields">
+                <figcaption>User profile: update username, email and profile picture.</figcaption>
+            </figure>
+
+            <section class="project-section">
+                <h2>The problem</h2>
+                <p>I wanted to learn how a real web application fits together, beyond tutorials that cover one piece at a time:</p>
+                <ul class="project-list">
+                    <li><strong>Authentication</strong> that handles sign-up, sign-in and forgotten passwords safely.</li>
+                    <li><strong>Data that belongs to users,</strong> so people can only edit their own posts.</li>
+                    <li><strong>Interaction between users</strong> through comments, and an admin view to manage it all.</li>
+                </ul>
+            </section>
+
+            <section class="project-section">
+                <h2>The solution</h2>
+                <p>A blog was the right size to cover all of it. The app lets people register, write and manage posts, read posts by different authors and discuss them in comments, with an admin dashboard for managing posts and users.</p>
+            </section>
+
+            <section class="project-section">
+                <h2>Key features</h2>
+                <div class="feature-grid">
+                    <div class="feature-card">
+                        <i class="fas fa-user-shield"></i>
+                        <h3>User accounts</h3>
+                        <p>Registration, secure sign-in and sign-out, and password reset by email.</p>
+                    </div>
+                    <div class="feature-card">
+                        <i class="fas fa-pen-nib"></i>
+                        <h3>Post management</h3>
+                        <p>Create, edit and delete blog posts, each with its own detail page.</p>
+                    </div>
+                    <div class="feature-card">
+                        <i class="fas fa-users"></i>
+                        <h3>Posts by author</h3>
+                        <p>Browse all posts, or view the posts written by a particular author.</p>
+                    </div>
+                    <div class="feature-card">
+                        <i class="fas fa-comments"></i>
+                        <h3>Comments</h3>
+                        <p>Readers discuss posts in a comment section under each post.</p>
+                    </div>
+                    <div class="feature-card">
+                        <i class="fas fa-id-badge"></i>
+                        <h3>User profiles</h3>
+                        <p>Users update their username, email and profile picture.</p>
+                    </div>
+                    <div class="feature-card">
+                        <i class="fas fa-gauge"></i>
+                        <h3>Admin dashboard</h3>
+                        <p>Admins manage posts and users from Django&#x27;s admin panel.</p>
+                    </div>
+                </div>
+            </section>
+
+            <div class="project-footer-nav">
+                <a href="../index.html#projects" class="btn btn-outlined">Back to projects</a>
+                <a href="https://github.com/Bivon822/Django-Blog-App" target="_blank" rel="noopener noreferrer" class="btn btn-primary"><i class="fab fa-github"></i> View Code</a>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="copyright">
+                <p>&copy; <span id="year"></span> Bivon. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../js/main.js"></script>
+    <script>
+        document.getElementById("year").textContent = new Date().getFullYear();
+    </script>
+</body>
+</html>
