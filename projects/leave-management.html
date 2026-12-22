@@ -3,11 +3,11 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Leave Management System by Bivon Momanyi: A web system for employees to request leave online and for managers to review and approve it in one place.">
+    <meta name="description" content="Leave Management System by Bivon Momanyi: A web system where employees apply for leave, track their balances and follow each request, while HR configures leave rules and runs reports.">
     <meta name="author" content="Bivon Momanyi">
     <meta property="og:title" content="Leave Management System | Bivon Momanyi">
-    <meta property="og:description" content="A web system for employees to request leave online and for managers to review and approve it in one place.">
-    <meta property="og:image" content="../assets/images/Home-leave.png">
+    <meta property="og:description" content="A web system where employees apply for leave, track their balances and follow each request, while HR configures leave rules and runs reports.">
+    <meta property="og:image" content="../assets/images/leave-illustration.svg">
     <meta property="og:type" content="article">
     <title>Leave Management System | Bivon Momanyi</title>
     <link rel="icon" type="image/x-icon" href="../assets/images/favicon_io/profile-picture.png">
@@ -53,20 +53,18 @@
             <a href="../index.html#projects" class="back-link"><i class="fas fa-arrow-left"></i> Back to projects</a>
 
             <header class="project-hero">
-                <span class="project-status">In progress</span>
                 <h1>Leave Management System</h1>
-                <p class="project-lead">A web system for employees to request leave online and for managers to review and approve it in one place.</p>
+                <p class="project-lead">A web system where employees apply for leave, track their balances and follow each request, while HR configures leave rules and runs reports.</p>
                 <div class="project-tags">
                     <span>C#</span>
                     <span>ASP.NET MVC</span>
                     <span>Entity Framework</span>
                 </div>
-                <p class="project-context"><i class="fas fa-circle-info"></i> Currently in development, built with ASP.NET MVC and Entity Framework in C#.</p>
             </header>
 
             <figure class="project-shot">
-                <img src="../assets/images/Home-leave.png" alt="Leave Management System sign-in page">
-                <figcaption>Sign-in page: staff sign in with their email, with remember-me and password reset.</figcaption>
+                <img src="../assets/images/leave-illustration.svg" alt="Illustration of a leave calendar with booked days, an approved request and a leave balance">
+                <figcaption>Leave requests, approvals and balances in one place.</figcaption>
             </figure>
 
             <section class="project-section">
@@ -74,41 +72,72 @@
                 <p>When leave runs on paper forms and email threads, the same problems keep coming back:</p>
                 <ul class="project-list">
                     <li><strong>Requests get lost.</strong> Forms sit in inboxes or on desks, and employees have to chase their manager for an answer.</li>
-                    <li><strong>No one knows who is off.</strong> Managers can&#x27;t easily see who is on leave this week when they plan work.</li>
-                    <li><strong>Balances are guesswork.</strong> Without one record, it is hard to know how many days someone has taken.</li>
+                    <li><strong>Balances are guesswork.</strong> Without one record, nobody is sure how many days someone has left or can carry forward.</li>
+                    <li><strong>Every leave type has its own rules.</strong> Maternity, sick and annual leave differ in days, eligibility and who approves them, which is hard to apply consistently by hand.</li>
+                    <li><strong>HR can&#x27;t see the big picture.</strong> Answering &quot;who took leave this year, and how much?&quot; means digging through paperwork.</li>
                 </ul>
             </section>
 
             <section class="project-section">
                 <h2>The solution</h2>
-                <p>The system gives every leave request one home. Employees submit requests online and follow their status, and managers review and approve them in one place, so there is a single, reliable record of leave.</p>
+                <p>The system gives every leave request one home. Employees apply online, see their balance update as they plan, and follow each request through approval. HR sets the rules for each leave type once, manages balances and public holidays, and pulls reports whenever they need them.</p>
             </section>
+
+            <figure class="project-shot">
+                <img src="../assets/images/leave-dashboard.png" alt="Employee dashboard showing annual leave available, pending requests, days taken, next leave and recent applications with their status" loading="lazy">
+                <figcaption>Employee dashboard: balance, pending requests, days taken and the status of recent applications.</figcaption>
+            </figure>
 
             <section class="project-section">
                 <h2>Key features</h2>
                 <div class="feature-grid">
                     <div class="feature-card">
+                        <i class="fas fa-gauge"></i>
+                        <h3>Employee dashboard</h3>
+                        <p>Annual leave available, pending requests, days taken this year and next planned leave, with recent applications and their status.</p>
+                    </div>
+                    <div class="feature-card">
                         <i class="fas fa-paper-plane"></i>
-                        <h3>Online leave requests</h3>
-                        <p>Employees submit leave requests from the browser instead of filling in paper forms.</p>
+                        <h3>Smart leave applications</h3>
+                        <p>Pick a leave type and dates, take half days, name the colleague covering your duties, and save as a draft or submit. Days applied and balance after leave update live.</p>
                     </div>
                     <div class="feature-card">
                         <i class="fas fa-route"></i>
-                        <h3>Status tracking</h3>
-                        <p>Employees can follow each request and see where it stands, without chasing their manager.</p>
+                        <h3>Approval workflow</h3>
+                        <p>Each request moves through clear statuses such as Pending HR, Approved, Rejected and Cancelled, routed to a supervisor or HR depending on the leave type.</p>
                     </div>
                     <div class="feature-card">
-                        <i class="fas fa-clipboard-check"></i>
-                        <h3>Manager approval</h3>
-                        <p>Managers review requests and approve them in one place.</p>
+                        <i class="fas fa-sliders"></i>
+                        <h3>Configurable leave types</h3>
+                        <p>HR sets days per year, gender eligibility, working or calendar day counting, carry-forward limits and the approver for each type.</p>
                     </div>
                     <div class="feature-card">
-                        <i class="fas fa-user-lock"></i>
-                        <h3>Secure accounts</h3>
-                        <p>Staff sign up and sign in with their email, with remember-me and password reset.</p>
+                        <i class="fas fa-scale-balanced"></i>
+                        <h3>Balances and carry forward</h3>
+                        <p>Accrued days, balance brought forward and days taken are tracked per employee, with carry forward and public holidays managed by HR.</p>
+                    </div>
+                    <div class="feature-card">
+                        <i class="fas fa-file-pdf"></i>
+                        <h3>Reports</h3>
+                        <p>A Leave Taken report filtered by period, department, leave type or employee, with totals, adjourned leave shown at actual days, and print or save as PDF.</p>
                     </div>
                 </div>
             </section>
+
+            <figure class="project-shot">
+                <img src="../assets/images/leave-apply.png" alt="Leave application form with leave type, date range, half-day options, reason, duties handover and a live leave summary" loading="lazy">
+                <figcaption>Applying for leave: half-day options, a handover colleague and a live summary of days and balance.</figcaption>
+            </figure>
+
+            <figure class="project-shot">
+                <img src="../assets/images/leave-types.png" alt="Leave types table with days per year, gender, counting rule, carry forward and approver for each type" loading="lazy">
+                <figcaption>HR configures each leave type: days per year, eligibility, counting rule, carry forward and approver.</figcaption>
+            </figure>
+
+            <figure class="project-shot">
+                <img src="../assets/images/leave-report.png" alt="Leave Taken report with date, department, leave type and employee filters, summary totals and a results table" loading="lazy">
+                <figcaption>Leave Taken report: filter by period, department, leave type or employee, then print or save as PDF.</figcaption>
+            </figure>
 
             <div class="project-footer-nav">
                 <a href="../index.html#projects" class="btn btn-outlined">Back to projects</a>
